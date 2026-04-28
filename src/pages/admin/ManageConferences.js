@@ -14,7 +14,7 @@ function ManageConferences() {
   const fetchData = async () => {
     try {
       setLoading(true);
-      const res = await fetch("http://localhost:6063/api/conferences");
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.app");
       if (!res.ok) throw new Error("Failed to fetch conferences");
       const data = await res.json();
       console.log("Conferences:", data);
@@ -43,7 +43,7 @@ function ManageConferences() {
     setSaving(true);
 
     try {
-      const res = await fetch("http://localhost:6063/api/conferences", {
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.app", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -78,7 +78,7 @@ function ManageConferences() {
 
     try {
       // ✅ Fixed template literal
-      const res = await fetch(`http://localhost:6063/api/conferences/${id}`, {
+      const res = await fetch(`https://conference-fullstack-backend-project-production.up.railway.app${id}`, {
         method: "DELETE",
       });
 

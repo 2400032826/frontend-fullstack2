@@ -5,7 +5,7 @@ function Conferences() {
   const [conferences, setConferences] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:6063/api/conferences")
+    fetch("https://conference-fullstack-backend-project-production.up.railway.app")
       .then((res) => res.json())
       .then((data) => {
         console.log("Participant Data:", data); // DEBUG

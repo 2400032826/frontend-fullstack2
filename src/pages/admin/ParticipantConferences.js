@@ -10,7 +10,7 @@ function Conferences() {
   // 🔥 FETCH CONFERENCES FROM BACKEND
   useEffect(() => {
     setLoading(true);
-    fetch("http://localhost:6063/api/conferences")
+    fetch("https://conference-fullstack-backend-project-production.up.railway.app")
       .then((res) => {
         if (!res.ok) throw new Error("Failed to fetch conferences");
         return res.json();
@@ -31,7 +31,7 @@ function Conferences() {
     const email = localStorage.getItem("email");
     if (!email) return;
 
-    fetch(`http://localhost:6063/api/registrations/${email}`)
+    fetch(`https://conference-fullstack-backend-project-production.up.railway.app/${email}`)
       .then((res) => res.json())
       .then((data) => {
         console.log("User registrations:", data);
@@ -58,7 +58,7 @@ function Conferences() {
     setRegistering((prev) => ({ ...prev, [id]: true }));
 
     try {
-      const res = await fetch("http://localhost:6063/api/registrations", {
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.app", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

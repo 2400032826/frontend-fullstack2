@@ -40,7 +40,7 @@ function Register() {
     setLoading(true);
 
     try {
-      const res = await fetch("http://localhost:6063/api/auth/register", {
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.app", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

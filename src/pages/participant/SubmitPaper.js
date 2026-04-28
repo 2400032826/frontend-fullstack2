@@ -24,7 +24,7 @@ function SubmitPaper() {
       formData.append("file", file);
       formData.append("email", localStorage.getItem("email")); // 🔥 REQUIRED
 
-      const res = await fetch("http://localhost:6063/api/submissions/submit", {
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.app", {
         method: "POST",
         body: formData,
       });

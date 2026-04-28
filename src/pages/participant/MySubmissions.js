@@ -5,7 +5,7 @@ function MySubmissions() {
   const [submissions, setSubmissions] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:6063/api/submissions")
+    fetch("https://conference-fullstack-backend-project-production.up.railway.app")
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data)) {

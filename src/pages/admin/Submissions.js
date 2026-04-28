@@ -5,7 +5,7 @@ function Submissions() {
   const [submissions, setSubmissions] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:6063/api/submissions") // ✅ GET API
+    fetch("https://conference-fullstack-backend-project-production.up.railway.app") // ✅ GET API
       .then((res) => res.json())
       .then((data) => {
         console.log("Fetched:", data);

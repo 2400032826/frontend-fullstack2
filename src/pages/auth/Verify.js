@@ -9,7 +9,7 @@ function Verify() {
     e.preventDefault();
 
     try {
-      const res = await fetch("http://localhost:6063/api/auth/verify", {
+      const res = await fetch("https://conference-fullstack-backend-project-production.up.railway.appy", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
